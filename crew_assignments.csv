@@ -1,0 +1,5 @@
+assignment_id,crew_id,outbound_shipment_id,assignment_date,tasks_completed,errors_made
+ASG-001,CRW-001,OUT-001,4/5/2025,12,0
+ASG-002,CRW-002,OUT-002,4/6/2025,18,1
+ASG-003,CRW-003,OUT-003,4/7/2025,8,0
+ASG-004,CRW-004,OUT-004,4/8/2025,15,2

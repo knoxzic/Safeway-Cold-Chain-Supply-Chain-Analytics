@@ -1,0 +1,5 @@
+crew_id,crew_name,warehouse_id,role,shift,start_date,performance_score,errors_logged,on_time_rate
+CRW-001,Maria Lopez,WH-001,Forklift Operator,Day,6/1/2023,94.5,2,0.97
+CRW-002,Jamal Washington,WH-002,Picker/Packer,Night,7/15/2023,88.2,5,0.91
+CRW-003,Sarah Chen,WH-001,Quality Inspector,Day,1/10/2024,96.8,1,0.99
+CRW-004,Carlos Rivera,WH-003,Loader,Day,9/5/2023,91.3,3,0.94

@@ -1,0 +1,5 @@
+supplier_id,supplier_name,product_type,location_state,contact_phone,avg_lead_time_days
+SUP-001,California Fresh Farms,Produce,CA,(555) 123-4567,2
+SUP-002,Wisconsin Dairy Co.,Dairy,WI,(555) 234-5678,3
+SUP-003,Texas Citrus Growers,Produce,TX,(555) 345-6789,1
+SUP-004,Florida Seafood Supply,Seafood,FL,(555) 456-7890,4

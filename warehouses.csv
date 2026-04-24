@@ -1,0 +1,5 @@
+warehouse_id,warehouse_name,location_city,location_state,primary_brand,capacity_sqft,established_date
+WH-001,Chicago Produce Hub,Chicago,IL,Safeway,450000,3/15/2020
+WH-002,Denver Cold Storage,Denver,CO,Jewel-Osco,320000,11/1/2019
+WH-003,Phoenix Fresh Distribution,Phoenix,AZ,Safeway,280000,2/10/2021
+WH-004,Seattle Northwest Depot,Seattle,WA,Safeway,410000,8/22/2018

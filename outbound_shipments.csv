@@ -1,0 +1,5 @@
+outbound_shipment_id,order_id,warehouse_id,route_id,ship_date,delivery_date,on_time,delivery_delay_hours,returned
+OUT-001,CA-2025-1001,WH-001,RT-001,4/5/2025,4/6/2025,TRUE,0,FALSE
+OUT-002,CA-2025-1002,WH-002,RT-002,4/6/2025,4/7/2025,TRUE,0,FALSE
+OUT-003,CA-2025-1003,WH-001,RT-003,4/7/2025,4/9/2025,FALSE,12,TRUE
+OUT-004,CA-2025-1004,WH-003,RT-004,4/8/2025,4/8/2025,TRUE,0,FALSE

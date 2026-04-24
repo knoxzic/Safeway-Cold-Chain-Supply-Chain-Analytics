@@ -1,0 +1,5 @@
+inbound_shipment_id,supplier_id,warehouse_id,product_type,shipment_date,quantity_cases,temp_check_pass,temp_avg_f,temp_min_f,temp_max_f
+INB-001,SUP-001,WH-001,Produce,4/1/2025,245,TRUE,38.2,36.5,39.8
+INB-002,SUP-002,WH-002,Dairy,4/2/2025,180,TRUE,36.8,35.1,38.2
+INB-003,SUP-003,WH-001,Produce,4/3/2025,310,FALSE,42.5,40.1,45.3
+INB-004,SUP-004,WH-003,Seafood,4/4/2025,95,TRUE,37.9,36.8,39.1

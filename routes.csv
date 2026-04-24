@@ -1,0 +1,5 @@
+route_id,warehouse_id,store_city,store_state,distance_miles,avg_transit_hours,avg_speed_mph,on_time_rate
+RT-001,WH-001,Indianapolis,IN,185,4.2,48,0.92
+RT-002,WH-002,Milwaukee,WI,95,2.8,52,0.95
+RT-003,WH-003,St. Louis,MO,270,5.5,45,0.89
+RT-004,WH-004,Omaha,NE,140,3.7,50,0.96
